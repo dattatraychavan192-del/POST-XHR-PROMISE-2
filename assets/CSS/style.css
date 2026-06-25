@@ -1,0 +1,52 @@
+
+
+.card-header{
+    padding: 1rem;
+    background-color: rgb(166, 201, 253);
+    font-weight: 400;
+   
+}
+.card-header h2{
+    font-style: normal;
+    height: 45px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+
+
+.card-header strong{
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-style: normal;
+}
+
+.card-footer{
+    background-color: rgb(166, 201, 253);
+    box-shadow: 2px 2px 2px 2px;
+}
+.card{ 
+       flex:1; 
+       height:100%; 
+
+}
+
+.highlight{
+    border: 2px solid rgb(163, 163, 226);
+    /* transition: all 0.2s ease; */
+}
+
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+}
